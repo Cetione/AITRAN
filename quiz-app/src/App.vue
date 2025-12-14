@@ -2,6 +2,7 @@
   <div>
     <nav>
       <router-link class="navlink" to="/">Home</router-link>
+      <router-link class="navlink" to="/login" style="margin-left: 10px">Login</router-link>
       <label for="locale">locale</label>
       <select v-model="locale">
         <option>en</option>
